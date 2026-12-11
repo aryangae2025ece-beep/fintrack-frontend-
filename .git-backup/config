@@ -1,0 +1,16 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/aryangae2025ece-beep/personal-finance-management-system.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[user]
+	name = aryangae2025ece-beep
+	email = aryanga.e2025ece@sece.ac.in
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
